@@ -1,3 +1,6 @@
-"""Lab 01, step 2: Foundations — superposition."""
+from qiskit import QuantumCircuit
 
-# TODO: Add the superposition exercise.
+qc = QuantumCircuit(1, 1)
+qc.h(0)
+qc.measure(0, 0)
+qc.draw('mpl')

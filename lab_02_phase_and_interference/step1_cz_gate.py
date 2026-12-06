@@ -1,3 +1,11 @@
-"""Lab 02, step 1: Phase and interference — CZ gate."""
+from qiskit import QuantumCircuit
+from qiskit.quantum_info import Statevector
 
-# TODO: Add the CZ gate exercise.
+cz_qc = QuantumCircuit(2)
+cz_qc.h(0)
+cz_qc.h(1)
+cz_qc.cz(0, 1)
+
+state = Statevector.from_instruction(cz_qc)
+print("Statevector after CZ:")
+print(state)

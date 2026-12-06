@@ -1,3 +1,8 @@
-"""Lab 09, step 1: VQE and hybrid optimization — ansatz."""
+from qiskit import QuantumCircuit
+from qiskit.circuit import Parameter
 
-# TODO: Add the ansatz exercise.
+theta = Parameter('theta')
+ansatz = QuantumCircuit(2)
+ansatz.ry(theta, 0)
+ansatz.cx(0, 1)
+print(ansatz)

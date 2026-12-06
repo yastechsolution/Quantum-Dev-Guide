@@ -1,3 +1,5 @@
-"""Lab 01, step 1: Foundations — circuit."""
+from qiskit import QuantumCircuit
 
-# TODO: Add the circuit exercise.
+# Create a Quantum Circuit with 1 qubit and 1 classical bit
+qc = QuantumCircuit(1, 1)
+print(qc)
